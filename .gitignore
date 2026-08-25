@@ -1,0 +1,18 @@
+# Raw datasets
+*.csv
+data/*.csv
+
+# Machine learning models
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
