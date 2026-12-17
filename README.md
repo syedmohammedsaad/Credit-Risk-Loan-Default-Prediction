@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Loan-level risk analysis, classification modelling and risk reporting.  
+> **Core stack:** Python · MySQL · scikit-learn · Power BI  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # 💳 Credit Risk & Loan Default Prediction
 
  
